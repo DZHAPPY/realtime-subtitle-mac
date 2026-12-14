@@ -1,0 +1,11 @@
+.DS_Store
+build/
+dist/
+*.xcuserstate
+*.xcresult
+.swiftpm/
+.env
+.env.*
+models/
+*.part
+*.log

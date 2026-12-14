@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleDisplayName</key>
+    <string>Realtime Subtitle Mac</string>
+    <key>CFBundleExecutable</key>
+    <string>RealtimeSubtitleMac</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.livesub.realtimesubtitle</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Realtime Subtitle Mac</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>MIT License · Inspired by febilly/realtime-subtitle</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Realtime Subtitle Mac 需要屏幕录制权限来捕获系统正在播放的声音，并生成实时字幕。</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Realtime Subtitle Mac 使用语音识别把音频转成文字。</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>当音频来源选择麦克风时，Realtime Subtitle Mac 需要访问麦克风。</string>
+</dict>
+</plist>
